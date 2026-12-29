@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme{--color-mist:#EEF3F1;--color-ink:#17302E;--color-teal:#1F6F68;--color-gold:#E0A526}
+body{background:var(--color-mist);color:var(--color-ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.2}
+h1{font-size:2.2rem;margin-bottom:1rem}h2{font-size:1.35rem}
+:focus-visible{outline:3px solid var(--color-teal);outline-offset:3px}
+.card{background:#fff;border-radius:14px;padding:1.25rem}
