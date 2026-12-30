@@ -13,7 +13,10 @@ export default async function TestPage({ params }: { params: Promise<{ id: strin
       <h1 className="mt-3">{t.name}</h1>
       <p>A test can help you notice how you are doing. It is not a diagnosis.</p>
       {t.src ? (
-        <iframe title={t.name} src={t.src} className="card mt-4 h-[75vh] w-full" />
+        <>
+          <p className="mt-4"><a className="underline" href={t.src} target="_blank" rel="noopener noreferrer">Open the test in a new tab</a> if it does not load below.</p>
+          <iframe title={t.name} src={t.src} className="card mt-4 h-[75vh] w-full" />
+        </>
       ) : (
         <div className="mt-4 rounded-xl border-2 border-dashed border-teal bg-white p-10 text-center">This test is coming soon.</div>
       )}

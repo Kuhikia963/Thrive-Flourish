@@ -8,7 +8,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <body>
         <Header />
         <main className="mx-auto max-w-5xl px-4 py-10">{children}</main>
-        <footer className="mx-auto max-w-5xl px-4 pb-8">This version has no accounts or tracking and stores nothing you type. <a className="underline" href="/help">Get help now</a></footer>
+        <footer className="mx-auto max-w-5xl px-4 pb-8">Some tests open apps hosted separately, which may collect the information you enter. <a className="underline" href="/help">Get help now</a></footer>
       </body>
     </html>
   );
